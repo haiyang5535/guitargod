@@ -113,4 +113,4 @@ The codebase is built around **one feature = one folder under `src/features/`**,
 
 ## License
 
-TBD — to be decided before the repo goes fully public. (Suggested: MIT.) Bundled third-party assets keep their own licenses: alphaTab (MPL-2.0), Bravura font (OFL), sonivox SoundFont (see `public/alphatab/soundfont/LICENSE`).
+[MIT](LICENSE) © 2026 GuitarGod contributors. Bundled third-party assets keep their own licenses: alphaTab (MPL-2.0), Bravura font (OFL), sonivox SoundFont (see `public/alphatab/soundfont/LICENSE`).
