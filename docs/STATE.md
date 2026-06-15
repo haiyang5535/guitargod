@@ -1,6 +1,6 @@
 # GuitarGod — Build State Log
 
-Project root: `/Users/haiyangwu/Projects/guitargod`. **MVP COMPLETE & VERIFIED (2026-06-15).**
+Project root: repo root (`guitargod/`). **MVP COMPLETE & VERIFIED (2026-06-15).**
 
 ## Status board — all done
 - [x] Research sweep (RESEARCH.md, SPEC.md)
@@ -16,7 +16,7 @@ Project root: `/Users/haiyangwu/Projects/guitargod`. **MVP COMPLETE & VERIFIED (
 - [x] Integration verified: `pnpm build` ✓, `cargo build` ✓, all 6 pages render w/ 0 console errors (headless Chrome), alphaTab audio-ready, EN/中文 toggle ✓, Gemini live (HTTP 200), native `tauri dev` window boots ✓
 
 ## How to run
-- Dev (native app): `cd /Users/haiyangwu/Projects/guitargod && pnpm tauri dev`
+- Dev (native app): `pnpm tauri dev` (from repo root)
 - Frontend only (browser, no Tauri invoke): `pnpm dev` → http://localhost:1420
 - Build bundle: `pnpm tauri build` (macOS .app/.dmg)
 - Source `$HOME/.cargo/env` if cargo not on PATH.
