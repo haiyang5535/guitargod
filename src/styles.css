@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+/* Design tokens (dark, warm studio tool). Exposed as Tailwind v4 theme colors so
+   utilities like bg-panel, text-muted, text-accent, border-border work app-wide. */
+@theme {
+  --color-bg: #0e0f13;
+  --color-panel: #16181d;
+  --color-panel-2: #1d2027;
+  --color-border: #2a2e37;
+  --color-text: #e8e9ec;
+  --color-muted: #9aa0ab;
+  --color-accent: #e0a458;
+  --color-accent-2: #e05a45;
+  --color-good: #4ade80;
+  --color-bad: #f87171;
+
+  --font-sans:
+    ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Helvetica,
+    Arial, sans-serif;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+  }
+
+  body {
+    margin: 0;
+    background-color: var(--color-bg);
+    color: var(--color-text);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  /* Subtle scrollbars that fit the dark theme. */
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: var(--color-border) transparent;
+  }
+  *::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+  *::-webkit-scrollbar-thumb {
+    background-color: var(--color-border);
+    border-radius: 9999px;
+  }
+  *::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  button {
+    font: inherit;
+    cursor: pointer;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 2px;
+  }
+}
